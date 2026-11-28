@@ -1,0 +1,6 @@
+﻿Configuration,Valid Output Rate,Chamfer Sim.,Volume F1,Diff F1
+NeuralCAD-Edit,81.3%,0.793,0.721,0.326
+Visual Hypotheses,89.6%,0.874,0.796,0.321
+Intent-Free Enhanced Editing,79.2%,0.779,0.725,0.293
+Intent-Aware Editing,87.5%,0.859,0.808,0.328
+DIA-CAD (ours),95.8%,0.942,0.885,0.354

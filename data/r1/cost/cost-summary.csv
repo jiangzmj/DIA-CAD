@@ -1,0 +1,97 @@
+﻿configuration,difficulty,cost_scope,cohort,n_tasks,n_any_component_observed,n_reported_components_present,n_native_main_usage,n_rerun_substitutes,n_component_missing,coverage_kind,input_tokens,output_tokens,reasoning_tokens,total_tokens,observed_cost_usd,usd_per_assigned_task_visible,usd_per_component_complete_task
+NeuralCAD-Edit Baseline,all,published_counted,all_assigned_tasks,48,48,48,36,0,0,all_components_archived,1863621,239020,124597,2102641,16.488705,0.343514688,0.343514688
+NeuralCAD-Edit Baseline,all,end_to_end_archived_visible,all_assigned_tasks,48,48,48,36,0,0,all_components_archived,1863621,239020,124597,2102641,16.488705,0.343514688,0.343514688
+NeuralCAD-Edit Baseline,all,end_to_end_provisional,all_assigned_tasks,48,48,48,36,0,0,all_components_archived,1863621,239020,124597,2102641,16.488705,0.343514688,0.343514688
+NeuralCAD-Edit Baseline,all,cad_loop_archived,all_assigned_tasks,48,48,48,36,0,0,all_components_archived,1863621,239020,124597,2102641,16.488705,0.343514688,0.343514688
+NeuralCAD-Edit Baseline,all,cad_loop_provisional,all_assigned_tasks,48,48,48,36,0,0,all_components_archived,1863621,239020,124597,2102641,16.488705,0.343514688,0.343514688
+NeuralCAD-Edit Baseline,all,end_to_end_common_original_cases,common_original_cases,35,35,35,35,0,0,all_components_archived,1740614,219091,113787,1959705,15.275800,0.436451429,0.436451429
+NeuralCAD-Edit Baseline,easy,published_counted,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,561105,53154,25200,614259,4.400145,0.275009063,0.275009063
+NeuralCAD-Edit Baseline,easy,end_to_end_archived_visible,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,561105,53154,25200,614259,4.400145,0.275009063,0.275009063
+NeuralCAD-Edit Baseline,easy,end_to_end_provisional,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,561105,53154,25200,614259,4.400145,0.275009063,0.275009063
+NeuralCAD-Edit Baseline,easy,cad_loop_archived,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,561105,53154,25200,614259,4.400145,0.275009063,0.275009063
+NeuralCAD-Edit Baseline,easy,cad_loop_provisional,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,561105,53154,25200,614259,4.400145,0.275009063,0.275009063
+NeuralCAD-Edit Baseline,easy,end_to_end_common_original_cases,common_original_cases,12,12,12,12,0,0,all_components_archived,552168,51343,24911,603511,4.301130,0.358427500,0.358427500
+NeuralCAD-Edit Baseline,medium,published_counted,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,566580,66402,37399,632982,4.824960,0.301560000,0.301560000
+NeuralCAD-Edit Baseline,medium,end_to_end_archived_visible,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,566580,66402,37399,632982,4.824960,0.301560000,0.301560000
+NeuralCAD-Edit Baseline,medium,end_to_end_provisional,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,566580,66402,37399,632982,4.824960,0.301560000,0.301560000
+NeuralCAD-Edit Baseline,medium,cad_loop_archived,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,566580,66402,37399,632982,4.824960,0.301560000,0.301560000
+NeuralCAD-Edit Baseline,medium,cad_loop_provisional,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,566580,66402,37399,632982,4.824960,0.301560000,0.301560000
+NeuralCAD-Edit Baseline,medium,end_to_end_common_original_cases,common_original_cases,11,11,11,11,0,0,all_components_archived,464585,51854,28018,516439,3.878545,0.352595000,0.352595000
+NeuralCAD-Edit Baseline,hard,published_counted,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,735936,119464,61998,855400,7.263600,0.453975000,0.453975000
+NeuralCAD-Edit Baseline,hard,end_to_end_archived_visible,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,735936,119464,61998,855400,7.263600,0.453975000,0.453975000
+NeuralCAD-Edit Baseline,hard,end_to_end_provisional,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,735936,119464,61998,855400,7.263600,0.453975000,0.453975000
+NeuralCAD-Edit Baseline,hard,cad_loop_archived,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,735936,119464,61998,855400,7.263600,0.453975000,0.453975000
+NeuralCAD-Edit Baseline,hard,cad_loop_provisional,all_assigned_tasks,16,16,16,12,0,0,all_components_archived,735936,119464,61998,855400,7.263600,0.453975000,0.453975000
+NeuralCAD-Edit Baseline,hard,end_to_end_common_original_cases,common_original_cases,12,12,12,12,0,0,all_components_archived,723861,115894,60858,839755,7.096125,0.591343750,0.591343750
+Visual Hypotheses,all,published_counted,all_assigned_tasks,48,35,35,35,0,13,some_components_missing,3259740,286884,166622,3546624,24.905220,0.518858750,0.711577714
+Visual Hypotheses,all,end_to_end_archived_visible,all_assigned_tasks,48,48,35,35,0,13,some_components_missing,5551875,434584,244386,5986459,40.796895,0.849935313,1.049047000
+Visual Hypotheses,all,end_to_end_provisional,all_assigned_tasks,48,48,47,35,12,1,includes_rerun_and_one_call_failures,5685886,447678,250459,6133564,41.859770,0.872078542,0.884648830
+Visual Hypotheses,all,cad_loop_archived,all_assigned_tasks,48,35,35,35,0,13,some_components_missing,3259740,286884,166622,3546624,24.905220,0.518858750,0.711577714
+Visual Hypotheses,all,cad_loop_provisional,all_assigned_tasks,48,47,47,35,12,1,includes_rerun_and_one_call_failures,3393751,299978,172695,3693729,25.968095,0.541001979,0.552512660
+Visual Hypotheses,all,end_to_end_common_original_cases,common_original_cases,35,35,35,35,0,0,all_components_archived,4943113,400036,227171,5343149,36.716645,1.049047000,1.049047000
+Visual Hypotheses,easy,published_counted,all_assigned_tasks,16,12,12,12,0,4,some_components_missing,747077,49723,28018,796800,5.227075,0.326692188,0.435589583
+Visual Hypotheses,easy,end_to_end_archived_visible,all_assigned_tasks,16,16,12,12,0,4,some_components_missing,1485193,92216,49871,1577409,10.192445,0.637027813,0.756168333
+Visual Hypotheses,easy,end_to_end_provisional,all_assigned_tasks,16,16,16,12,4,0,includes_rerun_and_one_call_failures,1510949,94210,50154,1605159,10.381045,0.648815313,0.648815313
+Visual Hypotheses,easy,cad_loop_archived,all_assigned_tasks,16,12,12,12,0,4,some_components_missing,747077,49723,28018,796800,5.227075,0.326692188,0.435589583
+Visual Hypotheses,easy,cad_loop_provisional,all_assigned_tasks,16,16,16,12,4,0,includes_rerun_and_one_call_failures,772833,51717,28301,824550,5.415675,0.338479688,0.338479688
+Visual Hypotheses,easy,end_to_end_common_original_cases,common_original_cases,12,12,12,12,0,0,all_components_archived,1310174,84105,46384,1394279,9.074020,0.756168333,0.756168333
+Visual Hypotheses,medium,published_counted,all_assigned_tasks,16,11,11,11,0,5,some_components_missing,885053,81238,51487,966291,6.862405,0.428900313,0.623855000
+Visual Hypotheses,medium,end_to_end_archived_visible,all_assigned_tasks,16,16,11,11,0,5,some_components_missing,1652618,131766,79077,1784384,12.216070,0.763504375,0.978648636
+Visual Hypotheses,medium,end_to_end_provisional,all_assigned_tasks,16,16,15,11,4,1,includes_rerun_and_one_call_failures,1735090,141335,84757,1876425,12.915500,0.807218750,0.842281667
+Visual Hypotheses,medium,cad_loop_archived,all_assigned_tasks,16,11,11,11,0,5,some_components_missing,885053,81238,51487,966291,6.862405,0.428900313,0.623855000
+Visual Hypotheses,medium,cad_loop_provisional,all_assigned_tasks,16,15,15,11,4,1,includes_rerun_and_one_call_failures,967525,90807,57167,1058332,7.561835,0.472614688,0.504122333
+Visual Hypotheses,medium,end_to_end_common_original_cases,common_original_cases,11,11,11,11,0,0,all_components_archived,1434467,119760,73343,1554227,10.765135,0.978648636,0.978648636
+Visual Hypotheses,hard,published_counted,all_assigned_tasks,16,12,12,12,0,4,some_components_missing,1627610,155923,87117,1783533,12.815740,0.800983750,1.067978333
+Visual Hypotheses,hard,end_to_end_archived_visible,all_assigned_tasks,16,16,12,12,0,4,some_components_missing,2414064,210602,115438,2624666,18.388380,1.149273750,1.406457500
+Visual Hypotheses,hard,end_to_end_provisional,all_assigned_tasks,16,16,16,12,4,0,includes_rerun_and_one_call_failures,2439847,212133,115548,2651980,18.563225,1.160201563,1.160201563
+Visual Hypotheses,hard,cad_loop_archived,all_assigned_tasks,16,12,12,12,0,4,some_components_missing,1627610,155923,87117,1783533,12.815740,0.800983750,1.067978333
+Visual Hypotheses,hard,cad_loop_provisional,all_assigned_tasks,16,16,16,12,4,0,includes_rerun_and_one_call_failures,1653393,157454,87227,1810847,12.990585,0.811911563,0.811911563
+Visual Hypotheses,hard,end_to_end_common_original_cases,common_original_cases,12,12,12,12,0,0,all_components_archived,2198472,196171,107444,2394643,16.877490,1.406457500,1.406457500
+Intent-Aware Editing,all,published_counted,all_assigned_tasks,48,48,48,48,0,0,all_components_archived,5457462,423585,246118,5881047,39.994860,0.833226250,0.833226250
+Intent-Aware Editing,all,end_to_end_archived_visible,all_assigned_tasks,48,48,48,48,0,0,all_components_archived,5457462,423585,246118,5881047,39.994860,0.833226250,0.833226250
+Intent-Aware Editing,all,end_to_end_provisional,all_assigned_tasks,48,48,48,48,0,0,all_components_archived,5457462,423585,246118,5881047,39.994860,0.833226250,0.833226250
+Intent-Aware Editing,all,cad_loop_archived,all_assigned_tasks,48,0,0,0,0,48,component_unseparated,,,,,,,
+Intent-Aware Editing,all,cad_loop_provisional,all_assigned_tasks,48,0,0,0,0,48,component_unseparated,,,,,,,
+Intent-Aware Editing,all,end_to_end_common_original_cases,common_original_cases,35,35,35,35,0,0,all_components_archived,3131665,315706,185065,3447371,25.129505,0.717985857,0.717985857
+Intent-Aware Editing,easy,published_counted,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,1571743,108976,65697,1680719,11.127995,0.695499688,0.695499688
+Intent-Aware Editing,easy,end_to_end_archived_visible,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,1571743,108976,65697,1680719,11.127995,0.695499688,0.695499688
+Intent-Aware Editing,easy,end_to_end_provisional,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,1571743,108976,65697,1680719,11.127995,0.695499688,0.695499688
+Intent-Aware Editing,easy,cad_loop_archived,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+Intent-Aware Editing,easy,cad_loop_provisional,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+Intent-Aware Editing,easy,end_to_end_common_original_cases,common_original_cases,12,12,12,12,0,0,all_components_archived,932326,83337,51255,1015663,7.161740,0.596811667,0.596811667
+Intent-Aware Editing,medium,published_counted,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,1585700,107803,61687,1693503,11.162590,0.697661875,0.697661875
+Intent-Aware Editing,medium,end_to_end_archived_visible,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,1585700,107803,61687,1693503,11.162590,0.697661875,0.697661875
+Intent-Aware Editing,medium,end_to_end_provisional,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,1585700,107803,61687,1693503,11.162590,0.697661875,0.697661875
+Intent-Aware Editing,medium,cad_loop_archived,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+Intent-Aware Editing,medium,cad_loop_provisional,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+Intent-Aware Editing,medium,end_to_end_common_original_cases,common_original_cases,11,11,11,11,0,0,all_components_archived,863578,75414,43566,938992,6.580310,0.598210000,0.598210000
+Intent-Aware Editing,hard,published_counted,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2300019,206806,118734,2506825,17.704275,1.106517188,1.106517188
+Intent-Aware Editing,hard,end_to_end_archived_visible,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2300019,206806,118734,2506825,17.704275,1.106517188,1.106517188
+Intent-Aware Editing,hard,end_to_end_provisional,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2300019,206806,118734,2506825,17.704275,1.106517188,1.106517188
+Intent-Aware Editing,hard,cad_loop_archived,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+Intent-Aware Editing,hard,cad_loop_provisional,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+Intent-Aware Editing,hard,end_to_end_common_original_cases,common_original_cases,12,12,12,12,0,0,all_components_archived,1335761,156955,90244,1492716,11.387455,0.948954583,0.948954583
+DIA-CAD,all,published_counted,all_assigned_tasks,48,48,48,48,0,0,all_components_archived,7966033,603741,344588,8569774,57.942395,1.207133229,1.207133229
+DIA-CAD,all,end_to_end_archived_visible,all_assigned_tasks,48,48,48,48,0,0,all_components_archived,7966033,603741,344588,8569774,57.942395,1.207133229,1.207133229
+DIA-CAD,all,end_to_end_provisional,all_assigned_tasks,48,48,48,48,0,0,all_components_archived,7966033,603741,344588,8569774,57.942395,1.207133229,1.207133229
+DIA-CAD,all,cad_loop_archived,all_assigned_tasks,48,0,0,0,0,48,component_unseparated,,,,,,,
+DIA-CAD,all,cad_loop_provisional,all_assigned_tasks,48,0,0,0,0,48,component_unseparated,,,,,,,
+DIA-CAD,all,end_to_end_common_original_cases,common_original_cases,35,35,35,35,0,0,all_components_archived,4741982,444685,258502,5186667,37.050460,1.058584571,1.058584571
+DIA-CAD,easy,published_counted,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2630190,167455,91564,2797645,18.174600,1.135912500,1.135912500
+DIA-CAD,easy,end_to_end_archived_visible,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2630190,167455,91564,2797645,18.174600,1.135912500,1.135912500
+DIA-CAD,easy,end_to_end_provisional,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2630190,167455,91564,2797645,18.174600,1.135912500,1.135912500
+DIA-CAD,easy,cad_loop_archived,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+DIA-CAD,easy,cad_loop_provisional,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+DIA-CAD,easy,end_to_end_common_original_cases,common_original_cases,12,12,12,12,0,0,all_components_archived,1679060,124196,69787,1803256,12.121180,1.010098333,1.010098333
+DIA-CAD,medium,published_counted,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2811303,208227,118533,3019530,20.303325,1.268957813,1.268957813
+DIA-CAD,medium,end_to_end_archived_visible,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2811303,208227,118533,3019530,20.303325,1.268957813,1.268957813
+DIA-CAD,medium,end_to_end_provisional,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2811303,208227,118533,3019530,20.303325,1.268957813,1.268957813
+DIA-CAD,medium,cad_loop_archived,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+DIA-CAD,medium,cad_loop_provisional,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+DIA-CAD,medium,end_to_end_common_original_cases,common_original_cases,11,11,11,11,0,0,all_components_archived,1528747,145722,87514,1674469,12.015395,1.092308636,1.092308636
+DIA-CAD,hard,published_counted,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2524540,228059,134491,2752599,19.464470,1.216529375,1.216529375
+DIA-CAD,hard,end_to_end_archived_visible,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2524540,228059,134491,2752599,19.464470,1.216529375,1.216529375
+DIA-CAD,hard,end_to_end_provisional,all_assigned_tasks,16,16,16,16,0,0,all_components_archived,2524540,228059,134491,2752599,19.464470,1.216529375,1.216529375
+DIA-CAD,hard,cad_loop_archived,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+DIA-CAD,hard,cad_loop_provisional,all_assigned_tasks,16,0,0,0,0,16,component_unseparated,,,,,,,
+DIA-CAD,hard,end_to_end_common_original_cases,common_original_cases,12,12,12,12,0,0,all_components_archived,1534175,174767,101201,1708942,12.913885,1.076157083,1.076157083

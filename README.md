@@ -2,7 +2,7 @@
 
 Design-Intent-Aware CAD editing: predicted visual targets, explicit design intent, and a state-driven CadQuery harness.
 
-This repository contains **the DIA-CAD implementation** and **48-task results** for all four paper conditions. 
+This repository contains the DIA-CAD implementation and the revised paper's five-configuration evaluation on 48 neuralCAD-Edit tasks.
 
 ## What DIA-CAD does
 
@@ -17,54 +17,61 @@ Entry point: `PYTHONPATH=src python -m harness.pipeline`. Settings live in `conf
 
 ## Experimental conditions
 
-All four rows used the same 48 official neuralCAD-Edit tasks (16 Easy / 16 Medium / 16 Hard) with `gpt-5.6-sol` (ChatGPT OAuth, reasoning medium). Only DIA-CAD is implemented here.
+The five configurations use the same 48 official neuralCAD-Edit tasks (16 Easy, 16 Medium, 16 Hard). The reported scores use the archived evaluation runs. The runtime in this repository implements DIA-CAD. The Intent-Free Enhanced Editing run used the direct editing mode (`no_intent`) and shared verification profile (`shared`) in the experimental harness.
 
-| Paper name | Visual target images | Structured design intent | Intent-aware harness |
+| Configuration | Visual target images | Structured design intent | Enhanced editing harness |
 |---|---|---|---|
-| NeuralCAD-Edit | no | no | no |
-| Visual Hypotheses | yes | no | no |
-| Intent-Aware Editing | no | yes | yes |
-| DIA-CAD | yes | yes | yes |
-
-- NeuralCAD-Edit: official CadQuery visual-update loop from the edit description.
-- Visual Hypotheses: predicted post-edit images as visual guidance, then that same loop; no structured intent.
-- Intent-Aware Editing: explicit intent and the DIA-CAD harness, without predicted target images.
-- DIA-CAD: predicted targets, structured intent, and the intent-aware harness.
+| NeuralCAD-Edit | No | No | No |
+| Visual Hypotheses | Yes | No | No |
+| Intent-Free Enhanced Editing | Yes | No | Yes |
+| Intent-Aware Editing | No | Yes | Yes |
+| DIA-CAD | Yes | Yes | Yes |
 
 ## Reported results
 
-Geometric metrics: Chamfer similarity (normalized), Volume F1, Diff F1. **n=48**; missing or unreadable Pred STL scores **0**. This repo cannot recompute those metrics (Start/GT/Pred meshes are not shipped). Cite the CSVs in `data/`.
+The revised evaluation reports normalized Chamfer Similarity, Volume F1, and Diff F1 over all 48 assigned tasks. A missing prediction scores zero. The archived CSVs contain the computed scores. Recomputing the geometric metrics requires the source, ground-truth, and predicted meshes.
 
-Estimated inference cost (not a vendor invoice):
+| Configuration | Valid outputs | Chamfer Similarity | Volume F1 | Diff F1 |
+|---|---:|---:|---:|---:|
+| NeuralCAD-Edit | 39/48 (81.3%) | 0.793 | 0.721 | 0.326 |
+| Visual Hypotheses | 43/48 (89.6%) | 0.874 | 0.796 | 0.321 |
+| Intent-Free Enhanced Editing | 38/48 (79.2%) | 0.779 | 0.725 | 0.293 |
+| Intent-Aware Editing | 42/48 (87.5%) | 0.859 | 0.808 | 0.328 |
+| DIA-CAD | 46/48 (95.8%) | 0.942 | 0.885 | 0.354 |
 
+[Table 3 CSV](data/r1/Table3-five-configurations.csv) · [Per-task scores](data/quality_per_case/) · [Per-task usage](data/usage/) · [Data and cost provenance](data/r1/README.md)
+
+### Figure 4 · Performance across task difficulty
+
+![Figure 4. CAD editing performance across task difficulty](images/r1/Fig4-five-configurations.png)
+
+[PDF](images/r1/Fig4-five-configurations.pdf) · [SVG](images/r1/Fig4-five-configurations.svg) · [Group statistics](data/r1/Fig4-group-stats.csv)
+
+### Figure 5 · Performance gains versus additional inference cost
+
+The figure compares each configuration with NeuralCAD-Edit within the same difficulty level. The cost axis uses recorded token usage at $5 per million input tokens and $30 per million output tokens. The estimate divides the observed cost by all assigned tasks, including tasks with missing usage.
+
+For Visual Hypotheses, the cost includes archived S0/S1 usage, 35 archived CAD-loop records, and 12 CAD-loop records from the 17 November rerun. Eleven of the 12 added records are single calls from failed rerun cases. One CAD-loop record is still missing. The geometry scores use the original Visual Hypotheses run. The Intent-Free Enhanced Editing cost archive contains usage for 41 of 48 tasks.
+
+![Figure 5. Relative performance gains versus additional inference cost](images/r1/Fig5-five-configurations-e2e.png)
+
+[PDF](images/r1/Fig5-five-configurations-e2e.pdf) · [SVG](images/r1/Fig5-five-configurations-e2e.svg) · [Plot data](data/r1/Fig5-plot-data.csv)
+
+### Figure 6 · Representative editing cases
+
+![Figure 6. Representative CAD editing cases across five configurations](images/r1/Fig6-five-configurations.png)
+
+[PDF](images/r1/Fig6-five-configurations.pdf) · [Case metadata](data/r1/fig6-cases.json) · [Diff F1 labels](data/r1/fig6-diff-f1.csv)
+
+### Rebuild Table 3 and Figures 4–6
+
+From the repository root, run the following commands with Python 3.10 or later. The builders use archived scores, usage summaries, and rendered tiles. They write to `artifacts/r1/` by default. Use Arial to match the Fig. 4–5 typography in the published images.
+
+```bash
+python -m pip install -r scripts/requirements.txt
+python scripts/build_five_group_figures.py
+python scripts/build_fig6.py
 ```
-USD = input_tokens / 1e6 × 5 + output_tokens / 1e6 × 30
-```
-
-That is **$5 per million input tokens** and **$30 per million output tokens**. Missing usage is $0; the denominator is all 16/48 tasks. Visual Hypotheses cost uses CAD-loop tokens only.
-
-Overall (n=48):
-
-| Condition | Valid Pred | Chamfer | Volume F1 | Diff F1 |
-|---|---|---|---|---|
-| NeuralCAD-Edit | 39/48 | 0.793 | 0.721 | 0.326 |
-| Visual Hypotheses | 43/48 | 0.874 | 0.796 | 0.321 |
-| Intent-Aware Editing | 42/48 | 0.859 | 0.808 | 0.328 |
-| DIA-CAD | 46/48 | 0.942 | 0.885 | 0.354 |
-
-Per-task files (`data/quality_per_case/`, `data/usage/`) still use older prefixes: `Visual Target Only` / `visual_target_only` = Visual Hypotheses; `Harness Only` / `harness_only` = Intent-Aware Editing. `data/result_models_index.csv` records which cases had Pred STEP/STL.
-
-**CAD editing performance across task difficulty**
-
-![CAD editing performance across task difficulty](images/figure_performance/figure_a_version_a_scatter_ci95.png)
-
-**Performance gains versus additional inference cost across task difficulty**
-
-![Performance gains versus additional inference cost across task difficulty](images/figure_cost/figure5_difficulty_tradeoff_relative_2x2.png)
-
-**Representative CAD editing cases**
-
-![Representative CAD editing cases](images/qualitative/figurec/figurec_set_5.png)
 
 ## Setup
 
@@ -167,8 +174,9 @@ Prompt text is not in this file; it stays under `workspace/prompts/cad_edit/`.
 config.yaml              Pipeline settings
 src/harness/             DIA-CAD implementation
 workspace/prompts/       Stage prompts
-data/                    48-task scores and token usage (four conditions)
-images/                  Paper figures
+data/                    Archived scores, usage, and R1 plotting data
+images/r1/               Revised Figures 4–6 and cached render tiles
+scripts/                 Table and figure builders
 requirements.txt
 LICENSE
 ```
