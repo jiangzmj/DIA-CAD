@@ -39,25 +39,25 @@ The revised evaluation reports normalized Chamfer Similarity, Volume F1, and Dif
 | Intent-Aware Editing | 42/48 (87.5%) | 0.859 | 0.808 | 0.328 |
 | DIA-CAD | 46/48 (95.8%) | 0.942 | 0.885 | 0.354 |
 
-[Table 3 CSV](data/r1/Table3-five-configurations.csv) · [Per-task scores](data/quality_per_case/) · [Per-task usage](data/r1/cost/per-case-cost.csv) · [Data notes](data/r1/README.md)
+
 
 ### Figure 4 · Performance across task difficulty
 
 ![Figure 4. CAD editing performance across task difficulty](images/r1/Fig4-five-configurations.png)
 
-[PDF](images/r1/Fig4-five-configurations.pdf) · [SVG](images/r1/Fig4-five-configurations.svg) · [Group statistics](data/r1/Fig4-group-stats.csv)
+
 
 ### Figure 5 · Performance gains versus additional inference cost
 
 ![Figure 5. Relative performance gains versus additional inference cost](images/r1/Fig5-five-configurations-e2e.png)
 
-[PDF](images/r1/Fig5-five-configurations-e2e.pdf) · [SVG](images/r1/Fig5-five-configurations-e2e.svg) · [Plot data](data/r1/Fig5-plot-data.csv)
+
 
 ### Figure 6 · Representative editing cases
 
 ![Figure 6. Representative CAD editing cases across five configurations](images/r1/Fig6-five-configurations.png)
 
-[PDF](images/r1/Fig6-five-configurations.pdf) · [Case metadata](data/r1/fig6-cases.json) · [Diff F1 labels](data/r1/fig6-diff-f1.csv)
+
 
 ### Rebuild Table 3 and Figures 4–6
 
