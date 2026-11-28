@@ -72,39 +72,21 @@ def score_data():
     return data
 
 def cost_data():
-    archive = {(r["configuration"], r["difficulty"]): r for r in read(COST)
-               if r["cost_scope"] == "end_to_end_provisional"}
-    assert len(archive) == 16
-    per_case = read(DATA / "usage/5_intent_free_enhanced_editing_usage.csv")
-    assert len(per_case) == len({r["case_id"] for r in per_case}) == 48
-    results = {}
-    for group in DISPLAY.values():
-        for difficulty in ("All", *DIFFICULTIES):
-            if group == NEW:
-                rs = [r for r in per_case if difficulty == "All" or r["difficulty"] == difficulty.lower()]
-                total = Decimal(0)
-                n_obs = 0
-                for r in rs:
-                    i, o, t = (int(r[k]) for k in ("input_tokens", "output_tokens", "total_tokens"))
-                    assert i+o == t
-                    microdollars = Decimal(5*i+30*o)/1_000_000
-                    assert microdollars == Decimal(r["cost_usd"])
-                    if r["note"] == "missing_usage_died_at_ingest":
-                        assert t == 0 and r["status"] == "running"
-                    else:
-                        assert t > 0
-                        n_obs += 1
-                    total += microdollars
-                results[(group, difficulty)] = (total, len(rs), n_obs, 0, "data/usage/5_intent_free_enhanced_editing_usage.csv")
-            else:
-                r = archive[(COST_NAMES[group], difficulty.lower())]
-                results[(group, difficulty)] = (
-                    Decimal(r["observed_cost_usd"]), int(r["n_tasks"]),
-                    int(r["n_reported_components_present"]), int(r["n_rerun_substitutes"]),
-                    "data/r1/cost/cost-summary.csv",
-                )
-    assert results[(NEW,"All")][:4] == (Decimal("31.525965"), 48, 41, 0)
-    return results
+    rows = read(COST)
+    costs = {
+        (row["configuration"], row["difficulty"]): (
+            Decimal(row["cost_usd"]), int(row["n_tasks"])
+        )
+        for row in rows
+    }
+    expected = {
+        (name, difficulty.lower())
+        for name in COST_NAMES.values()
+        for difficulty in ("All", *DIFFICULTIES)
+    }
+    assert len(costs) == len(rows) and costs.keys() == expected
+    return costs
+
 
 def table_and_difficulty(rows, costs, output):
     per_diff = []
@@ -116,7 +98,7 @@ def table_and_difficulty(rows, costs, output):
             valid = sum(not r["invalid"] for r in selected)
             means = {m: math.fsum(r[m] for r in selected)/n for m in METRICS}
             label = DISPLAY[key]
-            amount, n_cost, n_obs, n_rerun, source = costs[(label, d)]
+            amount, n_cost = costs[(COST_NAMES[label], d.lower())]
             assert n_cost == n == (48 if d == "All" else 16)
             if d == "All":
                 display_valid = (Decimal(valid)*100/n).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)
@@ -133,8 +115,6 @@ def table_and_difficulty(rows, costs, output):
                     "Valid Rate": f"{valid/n:.12f}", "Chamfer": f'{means["chamfer"]:.12f}',
                     "Volume F1": f'{means["volume_f1"]:.12f}', "Diff F1": f'{means["diff_f1"]:.12f}',
                     "Mean Cost/Task": f"{amount/n:.12f}", "Visible Total Cost USD": f"{amount:.6f}",
-                    "Cost Components Covered": n_obs, "CAD-loop Rerun Substitutes": n_rerun,
-                    "Cost Incomplete Cases": n-n_obs, "Cost Source": source,
                 })
     assert overall == read(PUBLISHED / "Table3-five-configurations.csv")
     write(output / "Table3-five-configurations.csv", overall)

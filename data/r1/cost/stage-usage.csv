@@ -1,97 +1,25 @@
-﻿configuration,difficulty,stage,parent_scope,n_tasks,independent_usage_rows,rows_with_parent_or_direct_usage,state,in_published_cost,input_tokens,output_tokens,reasoning_tokens,total_tokens,recorded_model_calls,rows_reporting_calls,visible_stage_cost_usd,visible_stage_usd_per_assigned_task,note
-NeuralCAD-Edit Baseline,all,s0_s1_frontend,end_to_end,48,0,0,not_used,not_applicable,,,,,,0,,,No standalone visual-hypothesis front-end. In-loop CAD rendering and image input may occur.
-NeuralCAD-Edit Baseline,all,initial_explicit_design_intent,end_to_end,48,0,0,not_used,not_applicable,,,,,,0,,,No separate intent stage.
-NeuralCAD-Edit Baseline,all,cad_loop_archived,end_to_end,48,48,48,direct_archive,included,1863621,239020,124597,2102641,104,30,16.488705,0.343514688,Model calls from initial editing generation to termination; reasoning is included in output.
-NeuralCAD-Edit Baseline,easy,s0_s1_frontend,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,No standalone visual-hypothesis front-end. In-loop CAD rendering and image input may occur.
-NeuralCAD-Edit Baseline,easy,initial_explicit_design_intent,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,No separate intent stage.
-NeuralCAD-Edit Baseline,easy,cad_loop_archived,end_to_end,16,16,16,direct_archive,included,561105,53154,25200,614259,4,4,4.400145,0.275009063,Model calls from initial editing generation to termination; reasoning is included in output.
-NeuralCAD-Edit Baseline,medium,s0_s1_frontend,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,No standalone visual-hypothesis front-end. In-loop CAD rendering and image input may occur.
-NeuralCAD-Edit Baseline,medium,initial_explicit_design_intent,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,No separate intent stage.
-NeuralCAD-Edit Baseline,medium,cad_loop_archived,end_to_end,16,16,16,direct_archive,included,566580,66402,37399,632982,35,10,4.824960,0.301560000,Model calls from initial editing generation to termination; reasoning is included in output.
-NeuralCAD-Edit Baseline,hard,s0_s1_frontend,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,No standalone visual-hypothesis front-end. In-loop CAD rendering and image input may occur.
-NeuralCAD-Edit Baseline,hard,initial_explicit_design_intent,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,No separate intent stage.
-NeuralCAD-Edit Baseline,hard,cad_loop_archived,end_to_end,16,16,16,direct_archive,included,735936,119464,61998,855400,65,16,7.263600,0.453975000,Model calls from initial editing generation to termination; reasoning is included in output.
-Visual Hypotheses,all,s0_s1_combined,end_to_end,48,48,48,combined_archive,excluded,2292135,147700,77764,2439835,328,48,15.891675,0.331076563,Archived reused front-end; orientation and view QC plus hypothesis generation and pair QC.
-Visual Hypotheses,all,s0_orientation_view_selection_and_qc,s0_s1_combined,48,0,48,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,all,s1_render_planning,s0_s1_combined,48,0,48,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,all,s1_image_generation,s0_s1_combined,48,0,48,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,all,s1_pair_consistency_qc,s0_s1_combined,48,0,48,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,all,image_tool_separate_charges,end_to_end,48,0,0,unavailable,not_separately_recorded,,,,,,0,,,The provider records response-level usage. Tool fees and output-image-specific tokens are not itemized.
-Visual Hypotheses,all,initial_explicit_design_intent,end_to_end,48,0,0,not_used,not_applicable,,,,,,0,,,Visual Hypotheses has S1 render-planning reasoning inside the front-end only.
-Visual Hypotheses,all,cad_loop_archived,end_to_end,48,35,35,direct_archive,included,3259740,286884,166622,3546624,,0,24.905220,0.518858750,Model calls from initial editing generation to termination; reasoning is included in output.
-Visual Hypotheses,all,cad_loop_provisional,end_to_end,48,47,47,archived_plus_nov17_rerun,not_in_original,3393751,299978,172695,3693729,15,12,25.968095,0.541001979,Call counts cover only the rerun entries; one case remains blank overall.
-Visual Hypotheses,easy,s0_s1_combined,end_to_end,16,16,16,combined_archive,excluded,738116,42493,21853,780609,107,16,4.965370,0.310335625,Archived reused front-end; orientation and view QC plus hypothesis generation and pair QC.
-Visual Hypotheses,easy,s0_orientation_view_selection_and_qc,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,easy,s1_render_planning,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,easy,s1_image_generation,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,easy,s1_pair_consistency_qc,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,easy,image_tool_separate_charges,end_to_end,16,0,0,unavailable,not_separately_recorded,,,,,,0,,,The provider records response-level usage. Tool fees and output-image-specific tokens are not itemized.
-Visual Hypotheses,easy,initial_explicit_design_intent,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,Visual Hypotheses has S1 render-planning reasoning inside the front-end only.
-Visual Hypotheses,easy,cad_loop_archived,end_to_end,16,12,12,direct_archive,included,747077,49723,28018,796800,,0,5.227075,0.326692188,Model calls from initial editing generation to termination; reasoning is included in output.
-Visual Hypotheses,easy,cad_loop_provisional,end_to_end,16,16,16,archived_plus_nov17_rerun,not_in_original,772833,51717,28301,824550,4,4,5.415675,0.338479688,Call counts cover only the rerun entries; one case remains blank overall.
-Visual Hypotheses,medium,s0_s1_combined,end_to_end,16,16,16,combined_archive,excluded,767565,50528,27590,818093,110,16,5.353665,0.334604063,Archived reused front-end; orientation and view QC plus hypothesis generation and pair QC.
-Visual Hypotheses,medium,s0_orientation_view_selection_and_qc,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,medium,s1_render_planning,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,medium,s1_image_generation,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,medium,s1_pair_consistency_qc,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,medium,image_tool_separate_charges,end_to_end,16,0,0,unavailable,not_separately_recorded,,,,,,0,,,The provider records response-level usage. Tool fees and output-image-specific tokens are not itemized.
-Visual Hypotheses,medium,initial_explicit_design_intent,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,Visual Hypotheses has S1 render-planning reasoning inside the front-end only.
-Visual Hypotheses,medium,cad_loop_archived,end_to_end,16,11,11,direct_archive,included,885053,81238,51487,966291,,0,6.862405,0.428900313,Model calls from initial editing generation to termination; reasoning is included in output.
-Visual Hypotheses,medium,cad_loop_provisional,end_to_end,16,15,15,archived_plus_nov17_rerun,not_in_original,967525,90807,57167,1058332,7,4,7.561835,0.472614688,Call counts cover only the rerun entries; one case remains blank overall.
-Visual Hypotheses,hard,s0_s1_combined,end_to_end,16,16,16,combined_archive,excluded,786454,54679,28321,841133,111,16,5.572640,0.348290000,Archived reused front-end; orientation and view QC plus hypothesis generation and pair QC.
-Visual Hypotheses,hard,s0_orientation_view_selection_and_qc,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,hard,s1_render_planning,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,hard,s1_image_generation,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,hard,s1_pair_consistency_qc,s0_s1_combined,16,0,16,included_in_parent_only,excluded,,,,,,0,,,No independent per-stage export.
-Visual Hypotheses,hard,image_tool_separate_charges,end_to_end,16,0,0,unavailable,not_separately_recorded,,,,,,0,,,The provider records response-level usage. Tool fees and output-image-specific tokens are not itemized.
-Visual Hypotheses,hard,initial_explicit_design_intent,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,Visual Hypotheses has S1 render-planning reasoning inside the front-end only.
-Visual Hypotheses,hard,cad_loop_archived,end_to_end,16,12,12,direct_archive,included,1627610,155923,87117,1783533,,0,12.815740,0.800983750,Model calls from initial editing generation to termination; reasoning is included in output.
-Visual Hypotheses,hard,cad_loop_provisional,end_to_end,16,16,16,archived_plus_nov17_rerun,not_in_original,1653393,157454,87227,1810847,4,4,12.990585,0.811911563,Call counts cover only the rerun entries; one case remains blank overall.
-Intent-Aware Editing,all,s0_s1_frontend,end_to_end,48,0,0,not_used,not_applicable,,,,,,0,,,No standalone visual-hypothesis front-end. In-loop CAD rendering and image input may occur.
-Intent-Aware Editing,all,pipeline_total,end_to_end,48,48,48,direct_archive,included,5457462,423585,246118,5881047,218,48,39.994860,0.833226250,Case meter reset before pipeline and snapshotted after it; totals include model calls recorded by the shared provider.
-Intent-Aware Editing,all,initial_explicit_design_intent,pipeline_total,48,0,48,included_in_parent_only,included_in_meter,,,,,,0,,,Initial intent is measured together with remaining runtime.
-Intent-Aware Editing,all,cad_loop,pipeline_total,48,0,48,included_in_parent_only,included_in_meter,,,,,,0,,,Separate input/output token totals unavailable; includes in-loop repair and verification.
-Intent-Aware Editing,easy,s0_s1_frontend,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,No standalone visual-hypothesis front-end. In-loop CAD rendering and image input may occur.
-Intent-Aware Editing,easy,pipeline_total,end_to_end,16,16,16,direct_archive,included,1571743,108976,65697,1680719,66,16,11.127995,0.695499688,Case meter reset before pipeline and snapshotted after it; totals include model calls recorded by the shared provider.
-Intent-Aware Editing,easy,initial_explicit_design_intent,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Initial intent is measured together with remaining runtime.
-Intent-Aware Editing,easy,cad_loop,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Separate input/output token totals unavailable; includes in-loop repair and verification.
-Intent-Aware Editing,medium,s0_s1_frontend,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,No standalone visual-hypothesis front-end. In-loop CAD rendering and image input may occur.
-Intent-Aware Editing,medium,pipeline_total,end_to_end,16,16,16,direct_archive,included,1585700,107803,61687,1693503,65,16,11.162590,0.697661875,Case meter reset before pipeline and snapshotted after it; totals include model calls recorded by the shared provider.
-Intent-Aware Editing,medium,initial_explicit_design_intent,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Initial intent is measured together with remaining runtime.
-Intent-Aware Editing,medium,cad_loop,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Separate input/output token totals unavailable; includes in-loop repair and verification.
-Intent-Aware Editing,hard,s0_s1_frontend,end_to_end,16,0,0,not_used,not_applicable,,,,,,0,,,No standalone visual-hypothesis front-end. In-loop CAD rendering and image input may occur.
-Intent-Aware Editing,hard,pipeline_total,end_to_end,16,16,16,direct_archive,included,2300019,206806,118734,2506825,87,16,17.704275,1.106517188,Case meter reset before pipeline and snapshotted after it; totals include model calls recorded by the shared provider.
-Intent-Aware Editing,hard,initial_explicit_design_intent,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Initial intent is measured together with remaining runtime.
-Intent-Aware Editing,hard,cad_loop,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Separate input/output token totals unavailable; includes in-loop repair and verification.
-DIA-CAD,all,s0_orientation_view_selection_and_qc,pipeline_total,48,0,48,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,all,s1_render_planning,pipeline_total,48,0,48,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,all,s1_image_generation,pipeline_total,48,0,48,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,all,s1_pair_consistency_qc,pipeline_total,48,0,48,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,all,image_tool_separate_charges,end_to_end,48,0,0,unavailable,not_separately_recorded,,,,,,0,,,The provider records response-level usage. Tool fees and output-image-specific tokens are not itemized.
-DIA-CAD,all,pipeline_total,end_to_end,48,48,48,direct_archive,included,7966033,603741,344588,8569774,497,48,57.942395,1.207133229,Case meter reset before pipeline and snapshotted after it; totals include model calls recorded by the shared provider.
-DIA-CAD,all,initial_explicit_design_intent,pipeline_total,48,0,48,included_in_parent_only,included_in_meter,,,,,,0,,,Initial intent is measured together with remaining runtime.
-DIA-CAD,all,cad_loop,pipeline_total,48,0,48,included_in_parent_only,included_in_meter,,,,,,0,,,Separate input/output token totals unavailable; includes in-loop repair and verification.
-DIA-CAD,easy,s0_orientation_view_selection_and_qc,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,easy,s1_render_planning,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,easy,s1_image_generation,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,easy,s1_pair_consistency_qc,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,easy,image_tool_separate_charges,end_to_end,16,0,0,unavailable,not_separately_recorded,,,,,,0,,,The provider records response-level usage. Tool fees and output-image-specific tokens are not itemized.
-DIA-CAD,easy,pipeline_total,end_to_end,16,16,16,direct_archive,included,2630190,167455,91564,2797645,167,16,18.174600,1.135912500,Case meter reset before pipeline and snapshotted after it; totals include model calls recorded by the shared provider.
-DIA-CAD,easy,initial_explicit_design_intent,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Initial intent is measured together with remaining runtime.
-DIA-CAD,easy,cad_loop,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Separate input/output token totals unavailable; includes in-loop repair and verification.
-DIA-CAD,medium,s0_orientation_view_selection_and_qc,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,medium,s1_render_planning,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,medium,s1_image_generation,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,medium,s1_pair_consistency_qc,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,medium,image_tool_separate_charges,end_to_end,16,0,0,unavailable,not_separately_recorded,,,,,,0,,,The provider records response-level usage. Tool fees and output-image-specific tokens are not itemized.
-DIA-CAD,medium,pipeline_total,end_to_end,16,16,16,direct_archive,included,2811303,208227,118533,3019530,170,16,20.303325,1.268957813,Case meter reset before pipeline and snapshotted after it; totals include model calls recorded by the shared provider.
-DIA-CAD,medium,initial_explicit_design_intent,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Initial intent is measured together with remaining runtime.
-DIA-CAD,medium,cad_loop,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Separate input/output token totals unavailable; includes in-loop repair and verification.
-DIA-CAD,hard,s0_orientation_view_selection_and_qc,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,hard,s1_render_planning,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,hard,s1_image_generation,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,hard,s1_pair_consistency_qc,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,"Shared pipeline meter, raw modality and per-call charges unavailable."
-DIA-CAD,hard,image_tool_separate_charges,end_to_end,16,0,0,unavailable,not_separately_recorded,,,,,,0,,,The provider records response-level usage. Tool fees and output-image-specific tokens are not itemized.
-DIA-CAD,hard,pipeline_total,end_to_end,16,16,16,direct_archive,included,2524540,228059,134491,2752599,160,16,19.464470,1.216529375,Case meter reset before pipeline and snapshotted after it; totals include model calls recorded by the shared provider.
-DIA-CAD,hard,initial_explicit_design_intent,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Initial intent is measured together with remaining runtime.
-DIA-CAD,hard,cad_loop,pipeline_total,16,0,16,included_in_parent_only,included_in_meter,,,,,,0,,,Separate input/output token totals unavailable; includes in-loop repair and verification.
+configuration,difficulty,n_tasks,stage,input_tokens,output_tokens,reasoning_tokens,total_tokens,cost_usd
+NeuralCAD-Edit Baseline,all,48,cad_loop,1863621,239020,124597,2102641,16.488705
+NeuralCAD-Edit Baseline,easy,16,cad_loop,561105,53154,25200,614259,4.400145
+NeuralCAD-Edit Baseline,medium,16,cad_loop,566580,66402,37399,632982,4.824960
+NeuralCAD-Edit Baseline,hard,16,cad_loop,735936,119464,61998,855400,7.263600
+Visual Hypotheses,all,48,s0_s1_combined,2292135,147700,77764,2439835,15.891675
+Visual Hypotheses,all,48,cad_loop,3393751,299978,172695,3693729,25.968095
+Visual Hypotheses,easy,16,s0_s1_combined,738116,42493,21853,780609,4.965370
+Visual Hypotheses,easy,16,cad_loop,772833,51717,28301,824550,5.415675
+Visual Hypotheses,medium,16,s0_s1_combined,767565,50528,27590,818093,5.353665
+Visual Hypotheses,medium,16,cad_loop,967525,90807,57167,1058332,7.561835
+Visual Hypotheses,hard,16,s0_s1_combined,786454,54679,28321,841133,5.572640
+Visual Hypotheses,hard,16,cad_loop,1653393,157454,87227,1810847,12.990585
+Intent-Aware Editing,all,48,pipeline_total,5457462,423585,246118,5881047,39.994860
+Intent-Aware Editing,easy,16,pipeline_total,1571743,108976,65697,1680719,11.127995
+Intent-Aware Editing,medium,16,pipeline_total,1585700,107803,61687,1693503,11.162590
+Intent-Aware Editing,hard,16,pipeline_total,2300019,206806,118734,2506825,17.704275
+DIA-CAD,all,48,pipeline_total,7966033,603741,344588,8569774,57.942395
+DIA-CAD,easy,16,pipeline_total,2630190,167455,91564,2797645,18.174600
+DIA-CAD,medium,16,pipeline_total,2811303,208227,118533,3019530,20.303325
+DIA-CAD,hard,16,pipeline_total,2524540,228059,134491,2752599,19.464470
+Intent-Free Enhanced Editing,all,48,pipeline_total,4321113,330680,203325,4651793,31.525965
+Intent-Free Enhanced Editing,easy,16,pipeline_total,1246497,81309,50672,1327806,8.671755
+Intent-Free Enhanced Editing,medium,16,pipeline_total,1328520,100117,64674,1428637,9.646110
+Intent-Free Enhanced Editing,hard,16,pipeline_total,1746096,149254,87979,1895350,13.208100

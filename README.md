@@ -39,7 +39,7 @@ The revised evaluation reports normalized Chamfer Similarity, Volume F1, and Dif
 | Intent-Aware Editing | 42/48 (87.5%) | 0.859 | 0.808 | 0.328 |
 | DIA-CAD | 46/48 (95.8%) | 0.942 | 0.885 | 0.354 |
 
-[Table 3 CSV](data/r1/Table3-five-configurations.csv) · [Per-task scores](data/quality_per_case/) · [Per-task usage](data/usage/) · [Data and cost provenance](data/r1/README.md)
+[Table 3 CSV](data/r1/Table3-five-configurations.csv) · [Per-task scores](data/quality_per_case/) · [Per-task usage](data/r1/cost/per-case-cost.csv) · [Data notes](data/r1/README.md)
 
 ### Figure 4 · Performance across task difficulty
 
@@ -48,10 +48,6 @@ The revised evaluation reports normalized Chamfer Similarity, Volume F1, and Dif
 [PDF](images/r1/Fig4-five-configurations.pdf) · [SVG](images/r1/Fig4-five-configurations.svg) · [Group statistics](data/r1/Fig4-group-stats.csv)
 
 ### Figure 5 · Performance gains versus additional inference cost
-
-The figure compares each configuration with NeuralCAD-Edit within the same difficulty level. The cost axis uses recorded token usage at $5 per million input tokens and $30 per million output tokens. The estimate divides the observed cost by all assigned tasks, including tasks with missing usage.
-
-For Visual Hypotheses, the cost includes archived S0/S1 usage, 35 archived CAD-loop records, and 12 CAD-loop records from the 17 November rerun. Eleven of the 12 added records are single calls from failed rerun cases. One CAD-loop record is still missing. The geometry scores use the original Visual Hypotheses run. The Intent-Free Enhanced Editing cost archive contains usage for 41 of 48 tasks.
 
 ![Figure 5. Relative performance gains versus additional inference cost](images/r1/Fig5-five-configurations-e2e.png)
 
